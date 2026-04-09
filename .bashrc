@@ -118,6 +118,13 @@ export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
 
+alias down="shutdown now"
 
-# flutter
-export PATH="/usr/bin/flutter/bin:$PATH"
+# nvim
+alias vi=nvim
+
+# claude
+export PATH="~/.local/bin:$PATH"
+
+# zoxide
+eval "$(zoxide init bash --cmd cd)"

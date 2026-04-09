@@ -12,6 +12,7 @@
     ],
     "modules-right": [
         "tray",
+        "custom/vpn",
         "memory",
         "network",
         "wireplumber",
@@ -90,6 +91,13 @@
         },
         "on-click": "pamixer -t",
         "scroll-step": 1
+    },
+    "custom/vpn": {
+        "exec": "~/.config/waybar/vpn-status.sh",
+        "return-type": "json",
+        "interval": 5,
+        "format": "{}",
+        "on-click": "~/.config/rofi/vpn/vpn-selector.sh &"
     },
     "custom/logo": {
         "format": "  ",
