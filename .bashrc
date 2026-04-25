@@ -128,3 +128,9 @@ export PATH="~/.local/bin:$PATH"
 
 # zoxide
 eval "$(zoxide init bash --cmd cd)"
+
+# opencode
+export PATH=/home/niklas/.opencode/bin:$PATH
+
+# add Pulumi to the PATH
+export PATH=$PATH:/home/niklas/.pulumi/bin

@@ -89,7 +89,8 @@
             "headphone": "",
             "default": ["󰖀","󰕾",""]
         },
-        "on-click": "pamixer -t",
+        "on-click": "~/.config/rofi/audio/audio.sh &",
+        "on-click-right": "pamixer -t",
         "scroll-step": 1
     },
     "custom/vpn": {
